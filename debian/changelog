@@ -1,4 +1,4 @@
-kebianos-desktop-common (2026.12.13+kebianos0.0.1-1) unstable; urgency=medium
+kebianos-desktop-common (2026.12.13+kebianos0.0.1-2) unstable; urgency=medium
 
   * Limpieza completa del paquete:
     - Eliminado postinst problemático (apt en maintainer script)
