@@ -1,0 +1,3 @@
+kebianos-desktop-common (2026.12.12+kebianos0.0.1-1) unstable; urgency=low
+
+    * Vercion inicial, contiene el escritorio de KDE mas el repo de onlyoffice y la app simple-scan y transmission-gtk
