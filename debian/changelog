@@ -1,5 +1,17 @@
+kebianos-desktop-common (2026.12.13+kebianos0.0.1-1) unstable; urgency=medium
+
+  * Limpieza completa del paquete:
+    - Eliminado postinst problemático (apt en maintainer script)
+    - Architecture: all (meta-paquete sin binarios)
+    - Dependencias deduplicadas y reducidas a metapackages base + apps extra
+    - Eliminado debian/install innecesario
+    - Eliminada clave GPG binaria del source (onlyoffice.gpg)
+    - debian/rules minimalista estándar
+
+ -- Daniel Magon <danny.mg302@gmail.com>  Sun, 13 Dec 2026 09:16:00 -0500
+
 kebianos-desktop-common (2026.12.12+kebianos0.0.1-1) unstable; urgency=low
 
-    * Vercion inicial, contiene el escritorio de KDE mas el repo de onlyoffice y la app simple-scan y transmission-gtk
+  * Versión inicial, contiene el escritorio de KDE más el repo de onlyoffice y la app simple-scan y transmission-gtk
 
-  -- Daniel <danny.mg302@gmail.com>  Sat, 12 Dec 2026 21:42:00 -0500
+ -- Daniel <danny.mg302@gmail.com>  Sat, 12 Dec 2026 21:42:00 -0500

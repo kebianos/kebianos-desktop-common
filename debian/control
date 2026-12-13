@@ -1,6 +1,6 @@
 Source: kebianos-desktop-common
-Section: utils
-Priority: important
+Section: metapackages
+Priority: optional
 Maintainer: Daniel Magon <danny.mg302@gmail.com>
 Build-Depends: debhelper-compat (= 13)
 Standards-Version: 4.7.0
@@ -8,8 +8,60 @@ Rules-Requires-Root: no
 Homepage: https://github.com/kebianos/kebianos-desktop-common
 
 Package: kebianos-desktop-common
-Architecture: any
-Depends: ${misc:Depends}, transmission-gtk, simple-scan, kde-baseapps, plasma-desktop, plasma-workspace, udisks2, upower, kwin-x11, xserver-xorg, kdeconnect, kde-cli-tools, kio-extras, kio-admin, kio-fuse, ksystemstats, libpam-kwallet5, powerdevil, systemsettings, bluedevil, breeze-gtk-theme, fonts-hack, fonts-noto-cjk, fonts-noto-hinted, fonts-noto-mono, fonts-noto-unhinted, ibus-data, kde-config-gtk-style, kde-config-screenlocker, kde-config-sddm, kde-style-oxygen-qt5, kgamma5, khelpcenter, khotkeys, kinfocenter, kio-extras, kmenuedit, kscreen, ksshaskpass, kwin-x11, kwrited, libpam-kwallet5, plasma-browser-integration, plasma-discover, plasma-disks, plasma-firewall, plasma-nm, plasma-pa, plasma-systemmonitor, plasma-thunderbolt, plasma-vault, powerdevil, systemsettings, xdg-desktop-portal-gtk, xdg-desktop-portal-kde, plasma-discover-backend-flatpak, dolphin-plugins, kde-config-gtk-style-preview, kwin-addons, gsmartcontrol, smart-notifier, qt5-qmltooling-plugins
-Description: Paquete que instala todo el escritorio de KDE para Kebian OS
-    Paquete que instala de forma automatica todo el escritorio de KDE mas una seleccion de aplicaciones para este mismo.
-
+Architecture: all
+Depends: ${misc:Depends},
+         plasma-desktop,
+         plasma-workspace,
+         kde-standard,
+         kdeconnect,
+         dolphin-plugins,
+         kde-cli-tools,
+         kio-admin,
+         kio-fuse,
+         ksystemstats,
+         plasma-discover-backend-flatpak,
+         plasma-browser-integration,
+         plasma-disks,
+         plasma-firewall,
+         plasma-nm,
+         plasma-pa,
+         plasma-systemmonitor,
+         plasma-thunderbolt,
+         plasma-vault,
+         powerdevil,
+         systemsettings,
+         bluedevil,
+         breeze-gtk-theme,
+         fonts-hack,
+         fonts-noto-cjk,
+         fonts-noto-hinted,
+         fonts-noto-mono,
+         fonts-noto-unhinted,
+         ibus-data,
+         kde-config-gtk-style,
+         kde-config-screenlocker,
+         kde-config-sddm,
+         kde-style-oxygen-qt5,
+         kgamma5,
+         khelpcenter,
+         khotkeys,
+         kinfocenter,
+         kmenuedit,
+         kscreen,
+         ksshaskpass,
+         kwrited,
+         sddm,
+         xdg-desktop-portal-gtk,
+         xdg-desktop-portal-kde,
+         transmission-gtk,
+         simple-scan,
+         gsmartcontrol,
+         smart-notifier,
+         qt5-qmltooling-plugins
+         libreoffice-common
+Description: Meta-paquete del escritorio KDE para Kebian OS
+ Instala KDE Plasma completo con una selección de aplicaciones y
+ utilidades listas para usar en Kebian OS (basado en Debian 13).
+ .
+ Incluye: Plasma, Discover (con Flatpak), KDE Connect, herramientas de
+ sistema, temas, fuentes, escáner, torrent, y utilidades de discos.

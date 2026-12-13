@@ -1,10 +1,9 @@
-.PHONY: build clean build-clean
+.PHONY: build clean build-clean install simualted
 
 build:
 	mkdir -p build
-	cp -r debian usr build/ 
+	cp -r debian build/
 	cd build && debuild -us -uc -b
-	apt install -s ./kebianos*.deb
 
 clean:
 	rm -rf build *.build* *.changes *.deb
@@ -12,5 +11,13 @@ clean:
 build-clean:
 	rm -rf build *.build* *.changes *.deb
 	mkdir -p build
-	cp -r debian usr build/
+	cp -r debian build/
 	cd build && debuild -us -uc -b
+
+install:
+	make build
+	sudo apt install ./kebianos*.deb -y
+
+simulated: 
+	make build
+	apt install -s ./kebianos*.deb
