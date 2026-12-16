@@ -1,3 +1,9 @@
+kebianos-desktop-common (2026.12.15+kebianos0.0.2-3) unstable; urgency=medium
+
+  * Se elimino el paquete conflictivo `khotkeys` 
+
+ -- Daniel <danny.mg302@gmail.com>  Dec, 15 2026 17:58:00 -0500
+
 kebianos-desktop-common (2026.12.13+kebianos0.0.1-2) unstable; urgency=medium
 
   * Limpieza completa del paquete:
