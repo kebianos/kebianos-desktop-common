@@ -55,7 +55,9 @@ Depends: ${misc:Depends},
          simple-scan,
          gsmartcontrol,
          smart-notifier,
-         qt5-qmltooling-plugins
+         qt5-qmltooling-plugins,
+         plymouth,
+         plymouth-themes
 Description: Meta-paquete del escritorio KDE para Kebian OS
  Instala KDE Plasma completo con una selección de aplicaciones y
  utilidades listas para usar en Kebian OS (basado en Debian 13).
