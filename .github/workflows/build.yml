@@ -1,0 +1,78 @@
+
+name: Debian 13 Build
+
+on:
+  push:
+    branches: [main]
+
+  pull_request:
+    branches: [main]
+
+  workflow_dispatch:
+
+jobs:
+  build:
+    name: Compilar en Debian 13
+    runs-on: ubuntu-latest
+
+    container:
+      image: debian:13
+
+    steps:
+      # Descargar el repositorio
+      - name: Descargar repositorio
+        uses: actions/checkout@v5
+
+      # Instalar herramientas de compilación
+      - name: Preparar entorno Debian
+        run: |
+          apt-get update
+
+          apt-get install -y \
+            build-essential \
+            devscripts \
+            debhelper \
+            dpkg-dev \
+            fakeroot \
+            git \
+            cmake \
+            pkg-config
+
+      # Información del entorno
+      - name: Información del sistema
+        run: |
+          cat /etc/debian_version
+          gcc --version
+          dpkg --print-architecture
+
+      # Compilar el paquete
+      - name: Compilar paquete
+        run: |
+          make build
+
+      # Recopilar los paquetes DEB
+      - name: Recopilar paquetes
+        run: |
+          mkdir -p artifacts
+
+          echo "Buscando paquetes DEB en la raíz..."
+
+          find . -maxdepth 1 -type f -name "*.deb" \
+            -exec cp -t artifacts {} +
+
+          echo "Paquetes encontrados:"
+          ls -lah artifacts
+
+          if [ -z "$(find artifacts -maxdepth 1 -type f -name '*.deb' -print -quit)" ]; then
+            echo "::error::No se encontraron paquetes DEB"
+            exit 1
+          fi
+
+      # Subir los paquetes a GitHub
+      - name: Publicar resultados
+        uses: actions/upload-artifact@v6
+        with:
+          name: debian-packages
+          path: artifacts/*.deb
+          if-no-files-found: error
+          retention-days: 30
