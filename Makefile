@@ -2,7 +2,7 @@
 
 build:
 	mkdir -p build
-	cp -r debian build/
+	cp -r debian usr build/
 	cd build && debuild -us -uc -b
 
 clean:
