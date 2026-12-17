@@ -1,3 +1,9 @@
+kebianos-desktop-common (2026.12.17+kebianos0.0.2-5) stable; urgency=low
+
+  * Se deshabilito el scritp hubicado en `/usr/share/initramfs-tools/hooks/plymouth` para que no muestre mas el logo de Debian
+
+ -- Daniel <danny.mg302@gmail.com>  Thu, 17 Dec 2026 17:07:00 -0500
+
 kebianos-desktop-common (2026.12.17+kebianos0.0.2-4) stable; urgency=low
 
   * Se añadio el postinst para modificar el tema de plymouth y se agregaron las dependencias correspondientes

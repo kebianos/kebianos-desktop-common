@@ -1,0 +1,4 @@
+#!/bin/sh
+# KebianOS: Debian Plymouth branding disabled.
+
+exit 0
