@@ -1,8 +1,0 @@
-#!/bin/bash
-
-cat > /usr/share/initramfs-tools/hooks/plymouth <<'EOF'
-#!/bin/sh
-exit 0
-EOF
-
-plymouth-set-default-theme -R bgrt

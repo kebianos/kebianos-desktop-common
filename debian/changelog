@@ -1,3 +1,17 @@
+kebianos-desktop-common (2026.12.21+kebianos1.0.2-8) stable; urgency=medium
+
+  * Correccion de "install"
+
+ -- Daniel <dann.mg302@gmail.com>  Thu, 21 Dec 2026 15:36:00 -0500
+
+
+kebianos-desktop-common (2026.12.21+kebianos1.0.2-7) stable; urgency=medium
+
+  * Correccion de postinst
+
+ -- Daniel <dann.mg302@gmail.com>  Thu, 21 Dec 2026 13:13:00 -0500
+
+
 kebianos-desktop-common (2026.12.21+kebianos1.0.2-6) stable; urgency=low
 
   * add gdebi
