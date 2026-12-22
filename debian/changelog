@@ -1,3 +1,10 @@
+kebianos-desktop-common (2026.12.21+kebianos1.0.2-9) stable; urgency=medium
+
+  * Añadido de Gdebi y VLC
+
+ -- Daniel <dann.mg302@gmail.com>  Thu, 21 Dec 2026 17:29:00 -0500
+
+
 kebianos-desktop-common (2026.12.21+kebianos1.0.2-8) stable; urgency=medium
 
   * Correccion de "install"
