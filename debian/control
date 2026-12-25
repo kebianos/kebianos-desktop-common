@@ -60,7 +60,8 @@ Depends: ${misc:Depends},
          plymouth-themes,
          gdebi,
          vlc,
-         metrolist
+         metrolist,
+         ntp
 Description: Meta-paquete del escritorio KDE para Kebian OS
  Instala KDE Plasma completo con una selección de aplicaciones y
  utilidades listas para usar en Kebian OS (basado en Debian 13).
