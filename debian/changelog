@@ -1,3 +1,9 @@
+kebianos-desktop-common (2026.12.24+kebianos1.0.2-10) stable; urgency=low
+
+  * Se añadio metrolist como dependencia
+
+ -- Daniel <danny.mg302@gmail.com>  Thu, 24 Dec 2026 19:42:00 -0500
+
 kebianos-desktop-common (2026.12.21+kebianos1.0.2-9) stable; urgency=medium
 
   * Añadido de Gdebi y VLC
